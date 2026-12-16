@@ -2,7 +2,7 @@ rule win_nemesiis_autohunt_worm_122026 {
   meta:
     author          = "0x0d4y"
     description     = "Detects the NemesIIS Autohunt"
-    referente       = "Internal Research.. soon on 0x0d4y's blog"
+    reference       = "Internal Research.. soon on 0x0d4y's blog"
     date            = "2026-12-16"
     score           = 100
     malware_family  = "win.nemesiis_autohunt"
